@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<title>Uma coisinha pra você</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Oi :)</h1>
+
+<p class="subtitle">
+Eu fiz um site pra você.
+</p>
+
+<div class="card">
+
+<h2>⏳ Nosso tempo</h2>
+
+<div id="contador"></div>
+
+<p class="small">
+desde que começamos a conversar
+</p>
+
+</div>
+
+
+<div class="card">
+
+<button onclick="abrirCarta()">Abrir carta 💌</button>
+
+<div id="carta" class="hidden">
+
+<p>
+Talvez fazer um site não seja algo comum,
+mas como programação faz parte do meu mundo,
+achei que seria um jeito legal de mostrar
+que você é importante pra mim.
+</p>
+
+<p>
+Desde o dia 11 de fevereiro de 2023,
+quando a gente começou a conversar,
+várias coisas simples viraram momentos especiais.
+</p>
+
+<p>
+Eu gosto da forma que a gente conversa,
+das risadas aleatórias
+e da forma que às vezes tudo fica leve.
+</p>
+
+<p>
+Não sei exatamente onde tudo isso vai chegar,
+mas sei que gosto muito da sua companhia.
+</p>
+
+<p>
+— Miguel
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>🎮 Mini jogo</h2>
+
+<p>Clique no coração 10 vezes</p>
+
+<div id="gameHeart">💗</div>
+
+<p id="gameText"></p>
+
+</div>
+
+
+<div class="card hidden" id="pergunta">
+
+<h2>Tenho uma pergunta...</h2>
+
+<p>Quer sair comigo?</p>
+
+<button onclick="sim()">SIM</button>
+
+<button onclick="sim()">CLARO</button>
+
+<button onclick="sim()">ÓBVIO</button>
+
+</div>
+
+
+<div class="card hidden" id="final">
+
+<h2>💖</h2>
+
+<p>sabia que você diria sim</p>
+
+<p class="big">
+amo vc
+</p>
+
+</div>
+
+
+<div class="secret" onclick="mostrarSegredo()">
+💗
+</div>
+
+<p id="segredo" class="hidden">
+amo vc
+</p>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
